@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Rayhan | Portfolio</title>
+    <!-- Font Awesome Link (Icons এর জন্য) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <nav class="navbar">
+            <!-- Left Side: Name -->
+            <div class="logo">Md. Rayhan</div>
+            
+            <!-- Center: Nav Links -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Right Side: CTA Button & Dark Mode Icon -->
+            <div class="nav-right">
+                <a href="#contact" class="btn-git">Get In Touch</a>
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i id="theme-icon" class="fas fa-moon"></i> <!-- চাঁদের আইকন -->
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section (Home) -->
+    <!-- Hero Section (Home) - Center Aligned -->
+    <section id="home" class="hero-section hero-centered">
+        <div class="hero-container">
+            
+            <!-- গোল বর্ডারসহ প্রোফাইল ইমেজ (টেক্সটের উপরে ও মাঝে) -->
+            <div class="hero-image">
+                <!-- আপনার ছবির নাম ও পাথ এখানে বসাবেন, যেমন: path/to/md-rayhan.jpg -->
+                <img src="profile.jpeg" alt="Md. Rayhan">
+            </div>
+
+            <!-- পরিচিতি টেক্সট (মাঝামাঝি অ্যালাইন করা) -->
+            <div class="hero-content">
+                <h3>Hello, I'm</h3>
+                <h1>Md. Rayhan</h1>
+                
+                <!-- ডেজিগনেশন/টাইটেল -->
+                <h2 class="hero-titles">
+                    IT Infrastructure Engineer | System Administrator | Full Stack Developer | Enterprise Solutions Enthusiast
+                </h2>
+                
+                <!-- বর্ণনা -->
+                <p class="hero-description">
+                    Building reliable IT infrastructure, developing scalable enterprise applications, and delivering secure technology solutions that help organizations operate efficiently. I combine hands-on technical expertise with a passion for continuous learning, innovation, and problem-solving.
+                </p>
+
+                <!-- বাটনসমূহ -->
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn-secondary">Get In Touch</a>
+                </div>
+
+                <!-- সোশ্যাল মিডিয়া আইকনসমূহ -->
+                <div class="hero-socials">
+                    <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:youremail@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Bouncing Arrow Button -->
+    <div class="scroll-down">
+        <a href="#about" aria-label="Scroll to About Section">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </div>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            
+            <!-- Section Header -->
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p>Passionate about building reliable IT systems and modern business solutions.</p>
+            </div>
+
+            <!-- Journey & Skills Container Box (Halka Shadow & Border) -->
+            <div class="about-card-box">
+                
+                <!-- My Journey Part -->
+                <div class="journey-content">
+                    <h3>My Journey</h3>
+                    <p>I am an IT professional with over five years of experience in technical support, system administration, infrastructure management, and enterprise IT operations.</p>
+                    <p>Currently working as a Senior Executive (IT Department) at Remark HB Limited, I manage Windows, Linux, and macOS environments, Active Directory, Microsoft 365 services, IT assets, user management, backup systems, and end-user technical support.</p>
+                    <p>Throughout my career, I have successfully supported enterprise IT operations, maintained secure infrastructure, managed hardware and software deployments, and provided technical assistance to hundreds of users.</p>
+                    <p>Beyond my professional role, I am passionate about software engineering. I continuously improve my skills in Python, Django, JavaScript, SQL, networking, automation, and enterprise application development. My long-term goal is to build complete business management systems that solve real-world organizational challenges.</p>
+                    <p>I believe technology should simplify work, improve productivity, and create long-term value for businesses.</p>
+                </div>
+
+                <!-- Divider Line -->
+                <hr class="box-divider">
+
+                <!-- Core Skills Part -->
+                <div class="skills-content">
+                    <h3>Core Skills & Technologies</h3>
+                    <ul class="skills-list">
+                        <li><i class="fas fa-check-circle"></i> IT Infrastructure Management</li>
+                        <li><i class="fas fa-check-circle"></i> System Administration</li>
+                        <li><i class="fas fa-check-circle"></i> Windows Server</li>
+                        <li><i class="fas fa-check-circle"></i> Linux Administration</li>
+                        <li><i class="fas fa-check-circle"></i> Active Directory</li>
+                        <li><i class="fas fa-check-circle"></i> Microsoft 365</li>
+                        <li><i class="fas fa-check-circle"></i> Technical Support</li>
+                        <li><i class="fas fa-check-circle"></i> Hardware & Software Troubleshooting</li>
+                        <li><i class="fas fa-check-circle"></i> IT Asset Management</li>
+                        <li><i class="fas fa-check-circle"></i> Network Administration</li>
+                        <li><i class="fas fa-check-circle"></i> Python</li>
+                        <li><i class="fas fa-check-circle"></i> Django</li>
+                        <li><i class="fas fa-check-circle"></i> HTML</li>
+                        <li><i class="fas fa-check-circle"></i> CSS</li>
+                        <li><i class="fas fa-check-circle"></i> JavaScript</li>
+                        <li><i class="fas fa-check-circle"></i> SQL</li>
+                        <li><i class="fas fa-check-circle"></i> MySQL</li>
+                        <li><i class="fas fa-check-circle"></i> Git & GitHub</li>
+                        <li><i class="fas fa-check-circle"></i> Enterprise Application Development</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Zoom Image Section -->
+    <section class="about-showcase-section">
+        <div class="showcase-container">
+            <div class="zoom-image-box">
+                <!-- 'infrastructure.jpg' এর জায়গায় আপনার সার্ভার, নেটওয়ার্কিং বা যেকোনো কাজের ছবি দিতে পারেন -->
+                <img src="infrastructure.png" alt="IT Infrastructure & Development Showcase">
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Projects</h2>
+            </div>
+            
+            <div class="slider-wrapper">
+                <button class="slide-arrow" id="slide-arrow-prev">&#8249;</button>
+                
+                <ul class="projects-slider" id="projects-slider">
+                    
+                    <li class="project-card">
+                        <div class="project-img">
+                            <img src="project1.jpg" alt="Enterprise IT Management System">
+                        </div>
+                        <div class="project-info">
+                            <h3>Enterprise IT Management System <span>(Featured)</span></h3>
+                            <p>A comprehensive enterprise platform designed to manage employees, departments, assets, support tickets, inventory, procurement, attendance, payroll, leave management, reports, and system administration through a centralized dashboard.</p>
+                            <div class="tech-stack">Python • Django • MySQL • Bootstrap • JavaScript</div>
+                            <div class="project-links">
+                                <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="project-card">
+                        <div class="project-img">
+                            <img src="project2.jpg" alt="Personal Portfolio Website">
+                        </div>
+                        <div class="project-info">
+                            <h3>Personal Portfolio Website</h3>
+                            <p>A modern responsive portfolio website showcasing my professional experience, technical skills, projects, certifications, resume, and contact information with a clean user experience.</p>
+                            <div class="tech-stack">Django • HTML • CSS • JavaScript</div>
+                            <div class="project-links">
+                                <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="project-card">
+                        <div class="project-img">
+                            <img src="project3.png" alt="Help Desk & Ticket Management">
+                        </div>
+                        <div class="project-info">
+                            <h3>Help Desk & Ticket Management System</h3>
+                            <p>An internal ticketing platform allowing employees to submit IT support requests while enabling administrators to track incidents, assign priorities, monitor SLAs, and generate reports.</p>
+                            <div class="tech-stack">Python • Django • MySQL</div>
+                            <div class="project-links">
+                                <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="project-card">
+                        <div class="project-img">
+                            <img src="project4.jpg" alt="IT Asset Management System">
+                        </div>
+                        <div class="project-info">
+                            <h3>IT Asset Management System</h3>
+                            <p>A centralized asset tracking solution for managing laptops, desktops, printers, networking devices, accessories, procurement records, maintenance schedules, and asset lifecycle.</p>
+                            <div class="tech-stack">Python • Django • MySQL</div>
+                            <div class="project-links">
+                                <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="project-card">
+                        <div class="project-img">
+                            <img src="project5.jpg" alt="Employee Management System">
+                        </div>
+                        <div class="project-info">
+                            <h3>Employee Management System</h3>
+                            <p>A secure employee management platform featuring authentication, user roles, employee profiles, attendance tracking, leave requests, department management, and reporting.</p>
+                            <div class="tech-stack">Python • Django • JavaScript</div>
+                            <div class="project-links">
+                                <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                                <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                
+                <button class="slide-arrow" id="slide-arrow-next">&#8250;</button>
+            </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Skills & Expertise</h2>
+            </div>
+            
+            <div class="skills-grid">
+                
+                <div class="skill-category">
+                    <h3>Operating Systems</h3>
+                    <div class="skill-item"><span>Windows <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Linux <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>macOS <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-item"><span>Python <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>JavaScript <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>C / C++ <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Dart / SQL <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <div class="skill-item"><span>HTML / CSS <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Django / Bootstrap <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>REST API <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skill-item"><span>MySQL <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>SQLite <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>SQLAlchemy <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Infrastructure & Networking</h3>
+                    <div class="skill-item"><span>Active Directory / Windows Server <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Microsoft Office 365 <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Routing, Switching & Troubleshooting <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Backup Solutions & Security <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Professional Skills</h3>
+                    <div class="skill-item"><span>Problem Solving & Collaboration <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Communication & IT Operations <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                    <div class="skill-item"><span>Project Planning & Leadership <b>90%</b></span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="learning-section">
+        <div class="container">
+            <div class="learning-box">
+                    <h3 style="font-size: 30px !important; font-weight: 600 !important; color: inherit; margin-bottom: 15px; display: inline-block;">
+                        Continuous Learning
+                    </h3>
+                    <p>Technology evolves rapidly, and so do I. I'm constantly exploring new frameworks, attending industry conferences, and contributing to open-source projects to stay at the forefront of innovation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section (Box Layout for Experience & Education) -->
+    <section id="experience" class="resume-section"style="scroll-margin-top: 80px;">
+        <div class="container">
+            <div class="resume-grid">
+                
+                <!-- Left Column: Work Experience -->
+                <div class="resume-column">
+                    <div class="section-title-left">
+                        <h2>Work Experience</h2>
+                    </div>
+                    <div class="boxes-container">
+                        
+                        <!-- Job Box 1 -->
+                        <div class="resume-box">
+                            <div class="box-header">
+                                <span class="box-date">October 2024 – Present</span>
+                                <h3 class="box-title">Senior Executive – IT Department</h3>
+                                <h4 class="box-company">Remark HB Limited</h4>
+                            </div>
+                            <p class="box-desc">Responsible for enterprise IT infrastructure, Active Directory administration, email management, system deployment, user support, backup solutions, IT asset management, procurement coordination, and technical troubleshooting across the organization.</p>
+                            <div class="responsibilities-tags">
+                                <strong>Key Responsibilities:</strong>
+                                <ul>
+                                    <li>Windows, Linux & macOS Administration</li>
+                                    <li>Active Directory User Management</li>
+                                    <li>Microsoft Office 365 & Email Configuration</li>
+                                    <li>IT Asset Management & Ticketing System</li>
+                                    <li>Data Backup & Network Support</li>
+                                    <li>Procurement Management</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Job Box 2 -->
+                        <div class="resume-box">
+                            <div class="box-header">
+                                <span class="box-date">December 2020 – October 2024</span>
+                                <h3 class="box-title">Junior Executive – IT Department</h3>
+                                <h4 class="box-company">Sundarban Courier Service (Pvt.) Ltd.</h4>
+                            </div>
+                            <p class="box-desc">Worked as a System Hardware Engineer providing hardware diagnostics, operating system installation, software troubleshooting, printer support, UPS maintenance, and desktop/laptop repair.</p>
+                        </div>
+
+                        <!-- Job Box 3 -->
+                        <div class="resume-box">
+                            <div class="box-header">
+                                <span class="box-date">January 2020 – December 2020</span>
+                                <h3 class="box-title">Parcel Supervisor</h3>
+                                <h4 class="box-company">Sundarban Courier Service (Pvt.) Ltd.</h4>
+                            </div>
+                            <p class="box-desc">Managed parcel operations while maintaining workflow efficiency and customer service standards.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Column: Education -->
+                <div class="resume-column">
+                    <div class="section-title-left">
+                        <h2>Education</h2>
+                    </div>
+                    <div class="boxes-container">
+                        
+                        <!-- Edu Box 1 -->
+                        <div class="resume-box highlight-edu-box">
+                            <div class="box-header">
+                                <span class="box-date">Graduated: 2024</span>
+                                <h3 class="box-title">Bachelor of Science in Computer Science & Engineering</h3>
+                                <h4 class="box-company">Shanto-Mariam University of Creative Technology</h4>
+                            </div>
+                            <p class="box-desc"><span class="cgpa-badge">CGPA: 3.75</span></p>
+                        </div>
+
+                        <!-- Edu Box 2 -->
+                        <div class="resume-box">
+                            <div class="box-header">
+                                <span class="box-date">2019</span>
+                                <h3 class="box-title">Higher Secondary Certificate (HSC)</h3>
+                                <h4 class="box-company">A.K.M College</h4>
+                            </div>
+                        </div>
+
+                        <!-- Edu Box 3 -->
+                        <div class="resume-box">
+                            <div class="box-header">
+                                <span class="box-date">2016</span>
+                                <h3 class="box-title">Secondary School Certificate (SSC)</h3>
+                                <h4 class="box-company">Itbaria U.C.K Secondary School</h4>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Learning Journey Section -->
+    <section class="cert-learning-section">
+        <div class="container">
+            <div class="two-column-grid">
+                
+                <!-- Certifications Box -->
+                <div class="info-card-box">
+                    <h3>Certifications</h3>
+                    <div class="cert-badges">
+                        <span class="cert-badge"><i class="fas fa-certificate"></i> Microsoft Office</span>
+                        <span class="cert-badge"><i class="fas fa-network-wired"></i> Networking Fundamentals</span>
+                        <span class="cert-badge"><i class="fab fa-python"></i> Python Programming</span>
+                        <span class="cert-badge"><i class="fab fa-linux"></i> Linux Administration</span>
+                        <span class="cert-badge"><i class="fas fa-code"></i> Django Web Development</span>
+                    </div>
+                    <p class="cert-note"><em>* Additional certifications can be added as you complete them.</em></p>
+                </div>
+
+                <!-- Learning Journey Box -->
+                <div class="info-card-box highlight-box">
+                    <h3>Learning Journey</h3>
+                    <p>Technology evolves every day, and I believe continuous learning is essential for every IT professional. I actively explore enterprise software development, system automation, cybersecurity, networking, cloud computing, and modern backend technologies to improve my technical expertise.</p>
+                    <p class="goal-text"><strong>My Goal:</strong> To become a highly skilled Infrastructure Engineer and Full Stack Enterprise Software Developer capable of designing complete business solutions from infrastructure to application deployment.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog & Insights Section -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Blog & Insights</h2>
+                <p style="text-align: center; color: #666; margin-top: -15px; margin-bottom: 40px;">Sharing knowledge, project experiences, technology tutorials, and practical solutions related to IT infrastructure, system administration, networking, cybersecurity, and software development.</p>
+            </div>
+            
+            <h3 class="upcoming-title">Upcoming Topics</h3>
+            <div class="blog-grid">
+                <div class="blog-card"><h5>Building Enterprise IT Management Systems with Django</h5></div>
+                <div class="blog-card"><h5>Windows Server Best Practices</h5></div>
+                <div class="blog-card"><h5>Active Directory Administration Guide</h5></div>
+                <div class="blog-card"><h5>IT Asset Management for Organizations</h5></div>
+                <div class="blog-card"><h5>Linux Administration Essentials</h5></div>
+                <div class="blog-card"><h5>Python Automation for IT Professionals</h5></div>
+                <div class="blog-card"><h5>Network Troubleshooting Techniques</h5></div>
+                <div class="blog-card"><h5>Deploying Django Applications on Linux Servers</h5></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Left Column: Let's Connect Message -->
+                <div class="contact-info-text">
+                    <h2>Let's Connect</h2>
+                    <p>I'm always interested in discussing technology, enterprise software development, IT infrastructure, networking, automation, and innovative business solutions.</p>
+                    <p>Whether you're looking for IT support, infrastructure consulting, software development, or collaboration on enterprise applications, I'd be happy to connect.</p>
+                </div>
+
+                <!-- Right Column: Contact Cards -->
+                <div class="contact-details-box">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-user"></i></div>
+                        <div class="contact-text">
+                            <span>Name</span>
+                            <strong>Md. Rayhan</strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-text">
+                            <span>Email</span>
+                            <strong><a href="mailto:mdrayhan.remarkhb@gmail.com">mdrayhan.remarkhb@gmail.com</a></strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-text">
+                            <span>Phone</span>
+                            <strong><a href="tel:+8801581225638">+880 1581-225638</a></strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-text">
+                            <span>Location</span>
+                            <strong>Dhaka, Bangladesh</strong>
+                        </div>
+                    </div>
+
+                    <!-- Social Media Links (LinkedIn & GitHub) -->
+                    <div class="social-connect-row">
+                        <a href="https://linkedin.com/in/md-rayhan-ab839b1b1" target="_blank" class="social-btn linkedin-btn">
+                            <i class="fab fa-linkedin-in"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/yourusername" target="_blank" class="social-btn github-btn">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <h2>Md. Rayhan</h2>
+                <p class="footer-tagline">IT Infrastructure Engineer | System Administrator | Full Stack Developer</p>
+                <p class="footer-bio">Building secure infrastructure, developing enterprise applications, and transforming ideas into reliable digital solutions.</p>
+                
+                <div class="footer-divider"></div>
+                
+                <p class="footer-copyright">&copy; 2026 Md. Rayhan. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

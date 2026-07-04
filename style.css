@@ -1,0 +1,1155 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Navbar Container */
+/* Navbar Container (Fixed top version) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    
+    /* স্ক্রোল করলেও নেভিগেশন বার ফিক্সড রাখার ম্যাজিক লাইনগুলো */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999; /* যাতে পেজের অন্য সব কন্টেন্টের উপরে নেভিগেশন বার থাকে */
+    
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+/* Logo / Name */
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #007bff; /* একটা সুন্দর নীল কালার */
+}
+
+/* Nav Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555555;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+/* Right Side Elements */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Get In Touch Button */
+.btn-git {
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #ffffff;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-git:hover {
+    background-color: #0056b3;
+}
+
+/* Dark Mode Icon Button */
+#theme-toggle {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #333333;
+    transition: color 0.3s, transform 0.2s;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+/* =====================================
+   Dark Mode Styles 
+======================================== */
+body.dark-mode {
+    background-color: #121212;
+    color: #f4f4f4;
+}
+
+body.dark-mode .navbar {
+    background-color: #1e1e1e;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .nav-links a {
+    color: #cccccc;
+}
+
+body.dark-mode .nav-links a:hover {
+    color: #378fe9;
+}
+
+body.dark-mode #theme-toggle {
+    color: #f1c40f; /* ডার্ক মোডে আইকন সোনালী হবে */
+}
+
+/* =====================================
+   Hero Section Styles (Always Centered)
+======================================== */
+.hero-section {
+    min-height: 100vh; /* পুরো স্ক্রিন জুড়ে থাকবে */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 140px 8% 60px 8%; /* উপরে ১৪০ পিক্সেল প্যাডিং দেওয়া হয়েছে যাতে নেভিগেশন বারের নিচে ছবিটা সুন্দরভাবে নামে */
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column; /* সবসময় উপর-নিচ থাকবে (মোবাইল ও ডেস্কটপ দুই জায়গাতেই) */
+    align-items: center; /* ছবি ও লেখা অনুভূমিকভাবে একদম মাঝে রাখবে */
+    text-align: center; /* সব টেক্সট সেন্টারে থাকবে */
+    gap: 35px; /* ছবি ও লেখার মাঝের দূরত্ব */
+    max-width: 850px;
+}
+
+/* গোল বর্ডারের ইমেজ */
+.hero-image img {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%; /* ইমেজ গোল করার জন্য */
+    object-fit: cover;
+    border: 6px solid #007bff; /* নীল বর্ডার */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05); /* হোভার করলে হালকা বড় হবে */
+}
+
+/* টেক্সট স্টাইল */
+.hero-content h3 {
+    font-size: 22px;
+    color: #666666;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #222222;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+.hero-titles {
+    font-size: 19px;
+    font-weight: 600;
+    color: #007bff;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    max-width: 700px; /* লেখাগুলো যাতে সুন্দর শেপে মাঝে থাকে */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-description {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* বাটন স্টাইল */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center; /* বাটনগুলো সবসময় মাঝে থাকবে */
+    margin-bottom: 35px;
+}
+
+.btn-primary, .btn-secondary {
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 30px; /* ক্যাপসুল বাটন (মাঝামাঝি লেআউটের সাথে ভালো মানায়) */
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #007bff;
+    border: 2px solid #007bff;
+}
+
+.btn-secondary:hover {
+    background-color: #007bff;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* সোশ্যাল মিডিয়া আইকন */
+.hero-socials {
+    display: flex;
+    gap: 25px;
+    justify-content: center; /* আইকনগুলোও সবসময় মাঝে থাকবে */
+    font-size: 30px;
+}
+
+.hero-socials a {
+    color: #666666;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.hero-socials a:hover {
+    color: #007bff;
+    transform: translateY(-3px); /* হোভার করলে হালকা উপরে উঠবে */
+}
+
+/* =====================================
+   Dark Mode Adjustments for Hero 
+======================================== */
+body.dark-mode .hero-content h3 { color: #bbbbbb; }
+body.dark-mode .hero-content h1 { color: #ffffff; }
+body.dark-mode .hero-titles { color: #378fe9; }
+body.dark-mode .hero-description { color: #cccccc; }
+body.dark-mode .hero-socials a { color: #cccccc; }
+body.dark-mode .hero-socials a:hover { color: #378fe9; }
+body.dark-mode .hero-image img { border-color: #378fe9; }
+
+/* =====================================
+   Bouncing Arrow Styles
+======================================== */
+.scroll-down {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ffffff;
+    transition: background 0.3s;
+}
+
+.scroll-down a {
+    font-size: 30px;
+    color: #007bff;
+    animation: bounce 2s infinite; /* এখানে লাফালাফি অ্যানিমেশনটি দেওয়া হয়েছে */
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+/* লাফালাফির মূল অ্যানিমেশন ফ্রেম */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-15px);
+    }
+    60% {
+        transform: translateY(-7px);
+    }
+}
+
+/* =====================================
+   About Me Section Styles
+======================================== */
+.about-section {
+    padding: 80px 8%;
+    background-color: #ffffff;
+    transition: background 0.3s;
+}
+
+.about-container {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Section Header */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+/* হেডিং এর নিচে সুন্দর একটা দাগ */
+.section-title h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #007bff;
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+
+.section-title p {
+    font-size: 18px;
+    color: #666666;
+}
+
+/* Journey & Skills মেইন বক্স (Halka Border & Shadow) */
+.about-card-box {
+    background-color: #ffffff;
+    border: 1px solid #eef2f5;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* হালকা প্রিমিয়াম শ্যাডো */
+    transition: background 0.3s, border 0.3s, box-shadow 0.3s;
+}
+
+.about-card-box h3 {
+    font-size: 24px;
+    color: #222222;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Journey Paragraphs */
+.journey-content p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify; /* লেখাগুলো দুই পাশে সমান থাকবে */
+}
+
+.journey-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* বক্সের ভেতরের ডিভাইডার লাইন */
+.box-divider {
+    border: 0;
+    height: 1px;
+    background: #eef2f5;
+    margin: 40px 0;
+}
+
+/* Skills List Layout */
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); /* রেসপনসিভ গ্রিড */
+    gap: 15px;
+    list-style: none;
+}
+
+.skills-list li {
+    font-size: 15px;
+    color: #555555;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* স্কিল আইকনের কালার */
+.skills-list i {
+    color: #28a745; /* সবুজ টিক চিহ্ন */
+    font-size: 16px;
+}
+
+/* =====================================
+   Dark Mode Adjustments for About Section
+======================================== */
+body.dark-mode .scroll-down { background-color: #121212; }
+body.dark-mode .scroll-down a { color: #378fe9; }
+body.dark-mode .about-section { background-color: #121212; }
+body.dark-mode .section-title h2 { color: #ffffff; }
+body.dark-mode .section-title h2::after { background-color: #378fe9; }
+body.dark-mode .section-title p { color: #bbbbbb; }
+
+body.dark-mode .about-card-box {
+    background-color: #1e1e1e;
+    border-color: #2d2d2d;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* ডার্ক মোডে একটু গাঢ় শ্যাডো */
+}
+
+body.dark-mode .about-card-box h3 { color: #ffffff; }
+body.dark-mode .journey-content p { color: #cccccc; }
+body.dark-mode .box-divider { background: #2d2d2d; }
+body.dark-mode .skills-list li { color: #cccccc; }
+body.dark-mode .skills-list i { color: #2ecc71; }
+
+/* =====================================
+   Zoom Image Showcase Styles
+======================================== */
+.about-showcase-section {
+    padding: 20px 8% 60px 8%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s;
+}
+
+.showcase-container {
+    max-width: 950px;
+    width: 100%;
+}
+
+/* ইমেজ রাখার মূল বক্স */
+.zoom-image-box {
+    width: 100%;
+    max-height: 450px; /* ইমেজের সর্বোচ্চ উচ্চতা */
+    border-radius: 12px;
+    overflow: hidden; /* জুম হওয়ার সময় ছবি যাতে বক্সের বাইরে চলে না যায় */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eef2f5;
+    transition: border-color 0.3s;
+}
+
+/* আসল ইমেজ স্টাইল */
+.zoom-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ছবি যেন ফেটে বা চ্যাপ্টা না হয়ে সুন্দর ফিট হয় */
+    display: block;
+    /* জুম ইফেক্টটিকে স্মুথ করার জন্য transition */
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); 
+}
+
+/* মাউস রাখলে (Hover) সামান্য জুম করার ম্যাজিক লাইন্ */
+.zoom-image-box:hover img {
+    transform: scale(1.06); /* ১.০৬ গুণ বড় বা জুম হবে */
+}
+
+/* =====================================
+   Dark Mode Adjustment
+======================================== */
+body.dark-mode .about-showcase-section {
+    background-color: #121212;
+}
+body.dark-mode .zoom-image-box {
+    border-color: #2d2d2d;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* =====================================
+   Featured Projects Slider Styles
+======================================== */
+.projects-section {
+    padding: 80px 8%;
+    background-color: #f9fbfd;
+    transition: background 0.3s;
+}
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.slider-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+/* প্রজেক্ট স্লাইডার ট্র্যাক */
+.projects-slider {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto; /* স্ক্রোলিং সচল করবে */
+    scroll-behavior: smooth;
+    list-style: none;
+    padding: 20px 10px;
+    scrollbar-width: none; /* ব্রাউজার স্ক্রোলবার হাইড করবে */
+}
+.projects-slider::-webkit-scrollbar {
+    display: none; /* ক্রোম/সাফারির জন্য স্ক্রোলবার হাইড */
+}
+/* এক একটি প্রজেক্ট কার্ড */
+.project-card {
+    min-width: 350px; /* ডেক্সটপে কার্ডের সাইজ */
+    max-width: 350px;
+    background: #ffffff;
+    border: 1px solid #eef2f5;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+@media (max-width: 500px) {
+    .project-card { min-width: 280px; } /* মোবাইলের জন্য একটু ছোট */
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+.project-img img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.project-info {
+    padding: 25px;
+}
+.project-info h3 {
+    font-size: 19px;
+    color: #222;
+    margin-bottom: 12px;
+}
+.project-info h3 span {
+    font-size: 12px;
+    color: #007bff;
+    background: #e6f0ff;
+    padding: 2px 8px;
+    border-radius: 20px;
+}
+.project-info p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    height: 110px; /* লেখা সমান লাইনে রাখার জন্য */
+    overflow: hidden;
+}
+.tech-stack {
+    font-size: 13px;
+    font-weight: 600;
+    color: #007bff;
+    margin: 15px 0;
+}
+.project-links {
+    display: flex;
+    gap: 15px;
+}
+.project-links a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+.project-links a:hover { color: #007bff; }
+
+/* স্লাইডার অ্যারো বাটন */
+.slide-arrow {
+    position: absolute;
+    background: #ffffff;
+    border: 1px solid #eef2f5;
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s;
+}
+.slide-arrow:hover { background: #007bff; color: #fff; }
+#slide-arrow-prev { left: -25px; }
+#slide-arrow-next { right: -25px; }
+
+/* =====================================
+   Skills & Expertise Progress Bar Styles
+======================================== */
+.skills-section {
+    padding: 80px 8%;
+    background-color: #ffffff;
+    transition: background 0.3s;
+}
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+.skill-category h3 {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 20px;
+    border-left: 4px solid #007bff;
+    padding-left: 10px;
+}
+.skill-item {
+    margin-bottom: 18px;
+}
+.skill-item span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    
+    /* left ar right-e neyar magic lines */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    
+    margin-bottom: 6px;
+}
+
+/* 90% text-tar style ektu light ba gray korar jonne */
+.skill-item span b {
+    font-weight: 600;
+    color: #007bff; /* Percentage-ta ke oii shundor blue color-ta deya holo */
+}
+
+/* =====================================
+   Dark Mode Adjustment
+======================================== */
+body.dark-mode .skill-item span b {
+    color: #378fe9; /* Dark mode-e ektu light blue */
+}
+/* প্রোগ্রেস বারের ব্যাকগ্রাউন্ড */
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #eef2f5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+/* ফিল হওয়া অংশ (৯০%) */
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    border-radius: 10px;
+}
+
+/* =====================================
+   Dark Mode Styles
+======================================== */
+body.dark-mode .projects-section { background-color: #1a1a1a; }
+body.dark-mode .project-card { background: #222222; border-color: #333; }
+body.dark-mode .project-info h3 { color: #fff; }
+body.dark-mode .project-info p { color: #bbb; }
+body.dark-mode .project-links a { color: #bbb; }
+body.dark-mode .project-links a:hover { color: #378fe9; }
+body.dark-mode .slide-arrow { background: #222; border-color: #333; color: #fff; }
+body.dark-mode .skills-section { background-color: #121212; }
+body.dark-mode .skill-category h3 { color: #fff; border-left-color: #378fe9; }
+body.dark-mode .skill-item span { color: #ccc; }
+body.dark-mode .progress-bar { background: #333; }
+body.dark-mode .progress { background: linear-gradient(90deg, #378fe9, #00c6ff); }
+
+/* =====================================
+   Continuous Learning Box Styles
+======================================== */
+.learning-section {
+    padding: 40px 8% 80px 8%;
+    background-color: #ffffff;
+    transition: background 0.3s;
+}
+
+/* মূল বক্স ডিজাইন (এখন পুরোপুরি মাঝামাঝি) */
+.learning-box {
+    max-width: 850px;
+    margin: 0 auto;
+    background-color: #ffffff; /* গ্রেডিয়েন্ট বাদ দিয়ে একদম সলিড সাদা করা হলো */
+    border: 1px solid #eef2f5; /* বর্ডার কালার আরেকটু সফট করা হলো */
+    border-radius: 16px;
+    padding: 40px;
+    
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center; 
+    gap: 20px;
+    
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04); /* ছায়াটি আরেকটু রিয়ালিস্টিক করা হলো */
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s, border-color 0.3s;
+}
+
+.learning-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.07);
+}
+
+/* টেক্সট স্টাইল */
+.learning-text h3 {
+    margin-bottom: 15px;
+}
+
+.learning-text p {
+    font-size: 16.5px;
+    color: #555555;
+    line-height: 1.8;
+    max-width: 700px; /* লেখাগুলো যাতে খুব বেশি ছড়িয়ে না যায় */
+    margin: 0 auto;
+}
+/* মোবাইলের জন্য রেসপনসিভ (উপর-নিচ করা) */
+@media (max-width: 600px) {
+    .learning-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    .learning-icon {
+        margin-bottom: 10px;
+    }
+}
+
+/* =====================================
+   Dark Mode Adjustments
+======================================== */
+body.dark-mode .learning-section {
+    background-color: #121212;
+}
+
+body.dark-mode .learning-box {
+    background-color: #1e1e1e; 
+    border-color: #2d2d2d;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .learning-icon {
+    background: #1e2530;
+    color: #378fe9;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .learning-text h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .learning-text p {
+    color: #cccccc;
+}
+
+/* =====================================
+   Resume Section Styles (Card/Box Layout)
+======================================== */
+.resume-section {
+    padding: 80px 8%;
+    background-color: #f9fbfd;
+    transition: background 0.3s;
+}
+.resume-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 40px;
+}
+@media (max-width: 600px) {
+    .resume-grid { grid-template-columns: 1fr; }
+}
+.section-title-left h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 30px;
+    border-left: 5px solid #007bff;
+    padding-left: 15px;
+}
+.boxes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+/* প্রতিটি আলাদা আলাদা বক্স */
+.resume-box {
+    background: #ffffff;
+    border: 1px solid #eef2f5;
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.02);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.resume-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+.box-header {
+    margin-bottom: 15px;
+}
+.box-date {
+    font-size: 12px;
+    font-weight: 600;
+    color: #007bff;
+    background: #e6f0ff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.box-title {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+.box-company {
+    font-size: 15px;
+    color: #555;
+    font-weight: 500;
+}
+.box-desc {
+    font-size: 14.5px;
+    color: #666;
+    line-height: 1.6;
+}
+.cgpa-badge {
+    background: #e6fffa;
+    color: #00a389;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+}
+/* এক্সপেরিয়েন্সের ভেতরের লিস্ট */
+.responsibilities-tags {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #eef2f5;
+}
+.responsibilities-tags strong {
+    font-size: 14px;
+    color: #333;
+}
+.responsibilities-tags ul {
+    margin-top: 8px;
+    padding-left: 18px;
+}
+.responsibilities-tags ul li {
+    font-size: 13.5px;
+    color: #555;
+    margin-bottom: 5px;
+}
+/* =====================================
+   Certifications & Learning Journey Styles
+======================================== */
+.cert-learning-section {
+    padding: 60px 8%;
+    background-color: #ffffff;
+    transition: background 0.3s;
+}
+.two-column-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 35px;
+}
+@media (max-width: 500px) {
+    .two-column-grid { grid-template-columns: 1fr; }
+}
+.info-card-box {
+    background: #ffffff;
+    border: 1px solid #eef2f5;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+}
+.info-card-box h3 {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 20px;
+}
+/* সার্টিফিকেশন ব্যাজ */
+.cert-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.cert-badge {
+    background: #f1f6fc;
+    color: #007bfff0;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #e2ecf8;
+}
+.cert-note {
+    font-size: 12px;
+    color: #888;
+    margin-top: 20px;
+}
+/* লার্নিং জার্নি হাইলাইট */
+.highlight-box {
+    background: linear-gradient(135deg, #ffffff 0%, #fafdff 100%);
+    border-right: 4px solid #007bff;
+}
+.highlight-box p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+.goal-text {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #e2ecf8;
+    color: #222 !important;
+}
+
+/* =====================================
+   Blog & Insights Styles
+======================================== */
+.blog-section {
+    padding: 80px 8%;
+    background-color: #f9fbfd;
+    transition: background 0.3s;
+}
+.upcoming-title {
+    font-size: 18px;
+    color: #007bff;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+.blog-card {
+    background: #ffffff;
+    border: 1px solid #eef2f5;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    transition: transform 0.3s, border-color 0.3s;
+}
+.blog-card:hover {
+    transform: translateY(-3px);
+    border-color: #007bff;
+}
+.blog-card h5 {
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+/* =====================================
+   Dark Mode Adjustments
+======================================== */
+body.dark-mode .resume-section { background-color: #1a1a1a; }
+body.dark-mode .section-title-left h2 { color: #fff; border-left-color: #378fe9; }
+body.dark-mode .resume-box { background: #222222; border-color: #333; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+body.dark-mode .box-date { background: #2d2d2d; color: #378fe9; }
+body.dark-mode .box-title { color: #fff; }
+body.dark-mode .box-company { color: #ccc; }
+body.dark-mode .box-desc { color: #aaa; }
+body.dark-mode .responsibilities-tags { border-top-color: #333; }
+body.dark-mode .responsibilities-tags strong { color: #eee; }
+body.dark-mode .responsibilities-tags ul li { color: #bbb; }
+body.dark-mode .cgpa-badge { background: #14322d; color: #32d7bc; }
+body.dark-mode .cert-learning-section { background-color: #121212; }
+body.dark-mode .info-card-box { background: #1e1e1e; border-color: #2d2d2d; }
+body.dark-mode .info-card-box h3 { color: #fff; }
+body.dark-mode .cert-badge { background: #252525; color: #378fe9; border-color: #333; }
+body.dark-mode .highlight-box { background: #1e1e1e; border-right-color: #378fe9; }
+body.dark-mode .highlight-box p { color: #aaa; }
+body.dark-mode .goal-text { border-top-color: #333; color: #fff !important; }
+body.dark-mode .blog-section { background-color: #1a1a1a; }
+body.dark-mode .blog-card { background: #222; border-color: #333; }
+body.dark-mode .blog-card h5 { color: #eee; }
+body.dark-mode .blog-card:hover { border-color: #378fe9; }
+
+/* =====================================
+   Contact Section Styles
+======================================== */
+.contact-section {
+    padding: 90px 8%;
+    background-color: #ffffff;
+    transition: background 0.3s;
+}
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+}
+@media (max-width: 850px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+.contact-info-text h2 {
+    font-size: 36px;
+    color: #222222;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.contact-info-text p {
+    font-size: 16.5px;
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* ডান পাশের কন্টাক্ট ইনফো কার্ড */
+.contact-details-box {
+    background: #f8fafd;
+    border: 1px solid #eef2f5;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+}
+.contact-details-box h3 {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.contact-icon {
+    width: 42px;
+    height: 42px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #007bff;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0,123,255,0.08);
+    flex-shrink: 0;
+}
+.contact-text span {
+    display: block;
+    font-size: 12px;
+    color: #777;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+.contact-text strong {
+    font-size: 15.5px;
+    color: #333;
+}
+.contact-text strong a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.contact-text strong a:hover {
+    color: #007bff;
+}
+
+/* সোশ্যাল বাটন রো */
+.social-connect-row {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px dashed #e2ecf8;
+}
+.social-btn {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s, opacity 0.2s;
+}
+.social-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+.linkedin-btn { background-color: #0077b5; color: #fff; }
+.github-btn { background-color: #24292e; color: #fff; }
+
+/* =====================================
+   Footer Styles
+======================================== */
+.main-footer {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 60px 8% 30px 8%;
+    text-align: center;
+}
+.footer-content h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+.footer-tagline {
+    font-size: 14px;
+    color: #007bff;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.footer-bio {
+    font-size: 14.5px;
+    color: #999999;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+.footer-divider {
+    height: 1px;
+    background: #222222;
+    max-width: 950px;
+    margin: 0 auto 25px auto;
+}
+.footer-copyright {
+    font-size: 13.5px;
+    color: #666666;
+}
+
+/* =====================================
+   Dark Mode Contact Adjustments
+======================================== */
+body.dark-mode .contact-section { background-color: #121212; }
+body.dark-mode .contact-info-text h2 { color: #ffffff; }
+body.dark-mode .contact-info-text p { color: #cccccc; }
+body.dark-mode .contact-details-box { background: #1e1e1e; border-color: #2d2d2d; }
+body.dark-mode .contact-details-box h3 { color: #ffffff; }
+body.dark-mode .contact-icon { background: #2d2d2d; color: #378fe9; box-shadow: none; }
+body.dark-mode .contact-text span { color: #999; }
+body.dark-mode .contact-text strong { color: #ffffff; }
+body.dark-mode .contact-text strong a { color: #ffffff; }
+body.dark-mode .contact-text strong a:hover { color: #378fe9; }
+body.dark-mode .social-connect-row { border-top-color: #2d2d2d; }
+body.dark-mode .github-btn { background-color: #333333; }
+body.dark-mode .footer-tagline { color: #378fe9; }
